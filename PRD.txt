@@ -1,0 +1,1222 @@
+﻿DOKUMEN
+SPESIFIKASI KEBUTUHAN PERANGKAT LUNAK
+
+
+MERASTORE
+
+
+untuk: 
+<Mahasiswa>
+
+
+
+
+Dipersiapkan oleh:
+<5053241032 Danendra Nayottama Hadi>
+<5053241037      Syafiq Ahmad Izzuddin>
+<5053241050       Ararya Arka Anugraha>
+
+
+Departemen Teknik Informatika - Institut Teknologi Sepuluh Nopember
+Kampus ITS Keputih Sukolilo Surabaya
+
+
+
+
+  
+
+	
+
+Departemen
+Teknik Informatika ITS
+	Nomor Dokumen
+	Halaman
+	SKPL-A13
+	hlm / 34 hlm
+	Revisi
+	-
+	21 April 2026
+	
+
+DAFTAR PERUBAHAN
+Revisi
+	Deskripsi
+	A
+	
+
+
+
+
+
+	B
+	
+
+
+
+
+
+	C
+	
+
+
+
+
+
+	D
+	
+
+
+
+
+
+	E
+	
+
+
+
+
+
+	F
+	
+
+
+
+
+
+	G
+	
+
+
+
+
+
+	
+
+
+
+
+
+INDEX
+TGL
+	-
+	A
+
+
+	B
+	C
+	D
+	E
+	F
+	G
+	Ditulis oleh
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Diperiksa oleh
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	Disetujui oleh
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+
+Daftar Halaman Perubahan
+Halaman
+	Revisi
+	Halaman
+	Revisi
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+	
+
+	
+
+
+
+Daftar Isi
+
+
+1        Pendahuluan        7
+1.1        Tujuan Penulisan Dokumen        7
+1.2        Lingkup Masalah        7
+1.3        Definisi dan Istilah        7
+1.4        Aturan Penamaan dan Penomoran        7
+1.5        Referensi        7
+1.6        Ikhtisar Dokumen        7
+2        Deskripsi Umum Perangkat Lunak        8
+2.1        Deskripsi Umum Sistem        8
+2.2        Fungsi Produk        8
+2.3        Karakteristik Pengguna        8
+2.4        Batasan        8
+2.5        Lingkungan Operasi        8
+3        Deskripsi Umum Kebutuhan        8
+3.1        Kebutuhan antarmuka eksternal        8
+3.1.1        Antarmuka pengguna        8
+3.1.2        Antarmuka perangkat keras        8
+3.1.3        Antarmuka perangkat lunak        8
+3.1.4        Antarmuka komunikasi        8
+3.2        Deskripsi Fungsional        9
+3.2.1        Use Case Diagram        9
+3.2.2        Fungsi 1: <nama use case>        9
+3.2.2.1        Skenario: <nama use case>        9
+3.2.2.2        Diagram Aktivitas: <nama use case>        9
+3.2.2.3        Diagram Sekuens: <nama use case>        9
+3.2.2.4        Diagram Kolaborasi Objek: <nama use case>        9
+3.3        Deskripsi Kelas-kelas        9
+3.3.1        Diagram Kelas        9
+3.3.2        Deskripsi Domain Persoalan        9
+3.3.3        Deskripsi Kelas Pengendali        9
+3.3.4        Deskripsi Kelas Entity (Persisten)        9
+3.3.5        Deskripsi Kelas Boundary        10
+3.4        Deskripsi Perilaku Sistem        10
+3.5        Kebutuhan Non Fungsional        10
+3.6        Batasan Perancangan        11
+3.7        Ringkasan Kebutuhan        11
+3.7.1        Ringkasan Kebutuhan Fungsional        11
+3.7.2        Ringkasan Kebutuhan Non Fungsional        11
+LAMPIRAN A ..………………………………………………………………………………………………………………...……A-1
+
+
+________________
+Daftar Tabel
+
+
+ 
+Tabel 1 Aturan Penamaan  dan Penomoran        7
+Tabel 2  Karakteristik Pengguna        8
+Tabel 3 Deskripsi Kelas Domain Persoalan        9
+Tabel 4 Deskripsi Kelas Pengendali        9
+Tabel 5 Deskripsi Kelas Entity        10
+Tabel 6 Deskripsi Kelas Boundary        10
+Tabel 7 Deskripsi Kebutuhan Non Fungsional        10
+Tabel 8 Ringkasan Kebutuhan Fungsional        11
+Tabel 9 Ringkasan Kebutuhan Non Fungsional        11
+________________
+Daftar Gambar 
+Daftar Gambar
+
+
+Gambar 2.1    Deskripsi Umum Sistem ............................................................. 9
+Gambar 3.2.1  Use Case Diagram ...................................................................... 12
+Gambar 3.2.2.2  Diagram Aktifitas 1 ................................................................ 13
+Gambar 3.2.3.2  Diagram Aktifitas 2 ................................................................ 15
+Gambar 3.2.4.2  Diagram Aktifitas 3 ................................................................ 17
+Gambar 3.2.5.2  Diagram Aktifitas 4 ................................................................ 18
+Gambar 3.2.6.2  Diagram Aktifitas 5 ................................................................ 19
+Gambar 3.2.7.2  Diagram Aktifitas 6 ................................................................ 20
+Gambar 3.2.8.2  Diagram Aktifitas 7 ................................................................ 21
+Gambar 3.2.9.2  Diagram Aktifitas 8 ................................................................ 22
+Gambar 3.2.10.2  Diagram Aktifitas 9 .............................................................. 23
+Gambar 3.2.11.2  Diagram Aktifitas 10 ............................................................ 24
+Gambar 3.2.12.2  Diagram Aktifitas 11 ............................................................ 25
+Gambar 3.2.13.2  Diagram Aktifitas 12 ............................................................ 26
+Gambar 3.2.14.2  Diagram Aktifitas 13 ............................................................ 27
+Gambar 3.2.15.2  Diagram Aktifitas 14 ............................................................ 28
+Gambar 3.2.16.2  Diagram Aktifitas 15 ............................................................ 29
+Gambar 3.3.1  Diagram Kelas ........................................................................... 30
+Gambar 3.4.1  Diagram Proses .......................................................................... 32
+Gambar 3.4.2  Diagram Data ............................................................................. 33
+
+
+
+
+
+
+
+
+1. Pendahuluan
+   1. Tujuan Penulisan Dokumen
+Dokumen ini disusun untuk mendefinisikan Spesifikasi Kebutuhan Perangkat Lunak (SKPL) atau System Requirement Specification (SRS)  MeraStore secara formal. Tujuannya adalah memberikan acuan yang jelas bagi tim pengembang dalam proses perancangan, implementasi, dan pengujian sistem. Dokumen ini juga menjadi referensi bagi stakeholder (developer, pengguna, dan pihak pengelola) agar memiliki pemahaman yang sama mengenai fungsi dan batasan sistem.
+   2. Lingkup Masalah
+Di lingkungan mahasiswa, platform besar seperti Shopee tak ramah untuk jualan merchandise kampus. Komisi tinggi dan setup rumit membuat seller kecil cepat tutup toko. Proses pengiriman paket tidak dapat diandalakan dan membuat pembeli rugi ratusan ribu. Tak ada pihak ketiga netral untuk mediasi refund barang cacat yang tak sesuai deskripsi, membuat jual-beli antar mahasiswa rawan penipuan. 
+Platform web kami selesaikan masalah jualan merchandise mahasiswa dengan form sederhana mirip Google Forms gratis tanpa komisi tinggi Shopee yang  mempermudah seller kecil untuk menjual barang. Penerimaan barang bisa melalui pengiriman penjual, atau pembeli mengambil sendiri untuk memastikan keamanan barang. Ada dua metode pembayaran, yaitu via QRIS atau COD.
+
+
+   3. Definisi dan Istilah
+
+
+Berikut adalah daftar definisi dan istilah penting yang digunakan dalam dokumen SKPL ini.
+* SRS        :        Software Requirements Specification
+* SKPL        :        Spesifikasi Kebutuhan Perangkat Lunak
+                Dokumen hasil analisis yang berisi spesifikasi kebutuhan perangkat lunak.
+* QRIS        :        Quick Response Code Indonesian Standard
+                Standar kode QR nasional yang ditetapkan oleh Bank Indonesia.
+* COD        :        Cash on Delivery
+                Lembaga Standardisasi di Amerika.
+* IEEE        :        Institute of Electrical and Electronics Engineering
+                Standar internasional untuk pengembangan dan perancangan produk.
+* TBD        :        To be defined
+
+
+
+
+   4. Aturan Penamaan dan Penomoran
+
+
+Penulisan dokumen SKPL ini menggunakan berbagai macam aturan penamaan  dan penomoran yang berbeda-beda untuk beberapa bagian tertentu. Aturan penamaan dan penomoran yang digunakan berdasarkan hal/bagian tersebut adalah seperti yang tercantum pada Tabel 1 berikut ini.
+
+
+Tabel 1 Aturan Penamaan  dan Penomoran
+Hal/Bagian
+	Aturan Penomoran/Penamaan
+	Kebutuhan Fungsional
+	SKPL-FXX : Menunjukkan kebutuhan fungsional ke-XX
+	Kebutuhan Non Fungsional
+	SKPL-NFXX: Menunjukkan kebutuhan non fungsional ke-XX
+	         
+   5. Referensi
+
+
+Beberapa textbook, panduan, atau dokumentasi lain yang digunakan sebagai acuan dalam pengembangan perangkat lunak ini adalah sebagai berikut:
+1. IEEE Std 830-1998: Recommended Practice for Software Requirements Specifications.
+2. Software Engineering, Aparctitioner’s Approach 5th edition, Roger S Pressman, Mc Graw Hill, 2001.
+3. Panduan Penggunaan dan Pengisian Spesifikasi Perangkat Lunak (SKPL), Jurusan Teknik Informatika, Institut Teknologi Bandung, 2000.
+4. Panduan Pengisian Spesifikasi Perangkat Lunak (SKPL) Berorientasi Proses, Jurusan Teknik Informatika, Institut Teknologi Bandung
+
+
+   6. Ikhtisar Dokumen
+Dokumen ini terdiri dari pendahuluan, deskripsi umum perangkat lunak, deskripsi kebutuhan (fungsional dan non-fungsional), batasan perancangan, serta ringkasan kebutuhan.
+________________
+2. Deskripsi Umum Perangkat Lunak
+
+
+   7. Deskripsi Umum Sistem 
+  
+
+Gambar 2.1 Deskripsi Umum Sistem
+MeraStore merupakan sistem e-commerce berbasis web yang dimiliki oleh Institut Teknologi Sepuluh Nopember Surabaya. Sistem ini hadir sebagai solusi digital untuk mendukung kegiatan jual beli secara praktis, aman, dan transparan. Melalui aplikasi ini, pengguna dapat melakukan transaksi secara end-to-end mulai dari pencatatan produk, pemesanan, pembayaran, hingga penerimaan barang.
+Pembeli dapat mengakses katalog produk yang ditawarkan oleh penjual, melakukan pemesanan, dan menyelesaikan pembayaran melalui sistem escrow yang menjamin keamanan transaksi. Setelah pesanan dibuat, pembeli memiliki dua opsi penerimaan barang: barang dikirim langsung oleh penjual atau diambil sendiri di lokasi penjual. Sistem kemudian mencatat status transaksi hingga pembeli melakukan konfirmasi penerimaan barang.
+Penjual dapat menambahkan produk baru, mengelola stok dan harga, serta menerima notifikasi pesanan. Penjual juga bertanggung jawab atas pengiriman atau penyerahan barang langsung kepada pembeli. Admin berperan sebagai pengelola sistem, melakukan monitoring transaksi, menghasilkan laporan periodik, serta menangani sengketa yang diajukan oleh pembeli.
+Dengan konsep ini, MeraStore tidak hanya menjadi platform jual beli online, tetapi juga menghadirkan fleksibilitas bagi pembeli dan penjual dalam menentukan cara transaksi. Sistem ini diharapkan mampu meningkatkan kepercayaan, kenyamanan, dan efisiensi dalam kegiatan jual beli di lingkungan ITS maupun masyarakat umum.
+   8. Fungsi Produk
+1. (SKPL-F01) Modul manajemen produk (tambah, edit, hapus).
+2. (SKPL-F02) Pemesanan dan pembayaran online dengan integrasi Payment Gateway.
+3. (SKPL-F03) Pelacakan pengiriman barang yang dikelola langsung oleh penjual.
+4. (SKPL-F04) Konfirmasi penerimaan barang oleh pembeli, baik untuk barang yang dikirim maupun diambil langsung.
+5. (SKPL-F05) Mekanisme sengketa dan mediasi oleh admin.
+6. (SKPL-F06) Dashboard monitoring dan laporan transaksi periodik.
+   1. Karakteristik Pengguna
+Karakteristik pengguna dijabarkan dalam tabel berikut ini.
+
+
+Tabel 2  Karakteristik Pengguna
+Kategori Pengguna
+	Tugas
+	Hak Akses ke aplikasi
+	Kemampuan yang harus dimiliki
+	Pembeli
+	Melakukan transaksi pembelian
+	- Akses katalog produk
+- Akses pemesanan dan pembayaran
+- Akses pelacakan dan konfirmasi barang
+- Akses pengajuan sengketa
+	-
+	Penjual
+	Mengelola produk dan pesanan.
+	- Akses modul manajemen produk
+- Akses daftar pesanan
+- Akses input status pengiriman
+- Akses notifikasi pesanan
+	-
+	Admin
+	Memantau sistem dan menangani sengketa.
+	- Akses dashboard monitoring
+- Akses modul laporan
+- Akses modul sengketa
+	-
+	
+
+   2. Batasan
+Pengembangan Merastore ini memiliki keterbatasan-keterbatasan yaitu sebagai berikut :
+1. Sistem berbasis web, diakses melalui browser.
+2. Sistem hanya mendukung transaksi dalam mata uang Rupiah.
+3. Sistem tidak menggunakan layanan logistik eksternal; pengiriman dan penyerahan barang dikelola langsung oleh penjual.
+   1. Lingkungan Operasi 
+Sistem berjalan pada server berbasis Linux/Windows dengan dukungan database relasional, dapat akses melalui browser modern (Chrome, Edge, Firefox), dan mendukung perangkat desktop dan mobile.
+
+
+3. Deskripsi Umum Kebutuhan 
+
+
+   2. Kebutuhan antarmuka eksternal
+
+
+      1. Antarmuka pengguna
+Merastore menggunakan antarmuka berbasis GUI (Graphic User Interfaces), dan pengguna dapat mengaksesnya melalui web.
+      2. Antarmuka perangkat keras
+N/A
+      3. Antarmuka perangkat lunak
+Merastore merupakan program yang akan dibangun dengan menggunakan bahasa HTML, CSS, Javascript, dan SQL server.
+      4. Antarmuka komunikasi
+Merastore merupakan sistem informasi berbasis web, sehingga pengguna bisa mengakses Merastore menggunakan browser yang terhubung dengan jaringan internet.
+   3. Deskripsi Fungsional
+      1. Use Case Diagram 
+          
+Gambar 3.2.1 Use Case Diagram
+      2. Fungsi 1: Melakukan Pesanan
+         1. Skenario: Pembeli memesan suatu barang
+
+
+Nama Use Case
+	Melakukan Pesanan
+	Nomor
+	SKPL-F02
+	Pemicu Kejadian
+	-
+	Deskripsi 
+	Pembeli melakukan proses pemesanan produk via sistem
+	Aktor 
+	Pembeli
+	Use Case Terkait 
+	-
+	Kondisi Awal 
+	Barang telah dikirim oleh Penjual via Kurir
+	Kondisi Akhir 
+	Pesanan tercatat dalam sistem dan menunggu konfirmasi
+	Alur Normal 
+	Aktor
+	Sistem
+	- Pembeli memilih barang/produk dari sistem
+- Pembeli memilih jumlah barang/produk
+- Pembeli tekan tombol “Pesan/Order”
+
+
+
+
+	- Sistem menunjukkan barang/produk ke pembeli
+- Sistem menyimpan data pesanan 
+	Kondisi Khusus 
+	-
+	
+
+
+
+         2. Diagram Aktivitas: Melakukan Pesanan
+  
+Gambar 3.2.2.2 Diagram Aktifitas 1
+   3. Fungsi 2: Konfirmasi Barang
+
+
+
+
+   3. Skenario : Konfirmasi Barang
+
+
+Nama Use Case
+	Konfirmasi Barang
+	Nomor
+	SKPL-F04
+	Pemicu Kejadian
+	-
+	Deskripsi 
+	Pembeli melakukan proses pemesanan produk via sistem
+	Aktor 
+	Pembeli
+	Use Case Terkait 
+	-
+	Kondisi Awal 
+	Pembeli harus minimal pernah login ke sistem
+	Kondisi Akhir 
+	Status pesanan telah selesai
+
+
+	Alur Normal 
+	Aktor
+	Sistem
+	- Pembeli membuka detail pesanan
+- Pembeli menekankan tombol “konfirmasi”
+
+
+
+
+
+
+
+
+	- Sistem memperbarui status pesanan
+	Kondisi Khusus 
+	-
+	
+
+   4. Diagram Aktivitas: Konfirmasi Barang
+  
+
+Gambar 3.2.3.2 Diagram Aktifitas 2
+
+
+   4. Fungsi 3: Melakukan Pembayaran
+   1. Skenario: Pembeli Melakukan Pembayaran
+________________
+
+
+Nama Use Case
+	Melakukan Pembayaran
+	Nomor
+	SKPL-F02
+	Pemicu Kejadian
+	-
+	Deskripsi 
+	Payment gateway
+	Aktor 
+	Pembeli
+	Use Case Terkait 
+	-
+	Kondisi Awal 
+	Pesanan sudah dibuat
+
+
+	Kondisi Akhir 
+	Status pembayaran berhasil/ gagal
+
+
+
+
+	Alur Normal 
+	Aktor
+	Sistem
+	      * Pembeli memilih metode pembayaran
+      * Pembeli melakukan pembayaran
+      * Payement gateway mengirim status ke sistem
+
+
+
+
+	      * Sistem mengirim data ke payment gateway
+      * Sistem memperbarui status pembayaran
+	Kondisi Khusus 
+	-
+	
+
+      2. Diagram Aktivitas: Melakukan Pembayaran
+  
+
+Gambar 3.2.4.2 Diagram Aktifitas 3
+      5. Fungsi 4: Melacak Pengiriman
+      1. Skenario: Pembeli melacak pengiriman barang
+
+
+Nama Use Case
+	Melacak Pengiriman
+	Nomor
+	SKPL-F03
+	Pemicu Kejadian
+	-
+	Deskripsi 
+	Logistic
+	Aktor 
+	Pembeli
+	Use Case Terkait 
+	-
+	Kondisi Awal 
+	Barang sudah dikirim dan nomor resi tersedia
+
+
+	Kondisi Akhir 
+	Informasi pengiriman ditampilkan
+
+
+
+
+	Alur Normal 
+	Aktor
+	Sistem
+	      * Pembeli membuka fitur pelacakan
+
+
+	      * Sistem mengambil data dari layanan logistik
+      * Sistem menampilkan status pengiriman
+	Kondisi Khusus 
+	-
+	
+
+      2. Diagram Aktivitas: Melacak Pengiriman
+  
+
+Gambar 3.2.5.2 Diagram Aktifitas 4
+      6. Fungsi 5: Pengambilan Barang (Self-Pickup)
+      1. Skenario: Pembeli dapat mengambil barang langsung di penjual atau meminta agar barang dikirim ke pembeli
+
+
+Nama Use Case
+	Pengambilan Barang (Self-Pickup)
+	Nomor
+	SKPL-F04
+	Pemicu Kejadian
+	-
+	Deskripsi 
+	Proses pengambilan barang dan pembeli mengambilnya sendiri
+	Aktor 
+	Pembeli, Penjual
+	Use Case Terkait 
+	-
+	Kondisi Awal 
+	Pesanan sudah dibayar, status pesanan 'Siap Diambil', dan memilih opsi “Self-Pickup”.
+	Kondisi Akhir 
+	Status pesanan berubah menjadi 'Selesai' dan barang diterima oleh         pembeli
+	Alur Normal 
+	Aktor
+	Sistem
+	      * Pembeli mendatangi lokasi penjual dan menunjukkan Kode QR pesanan di aplikasi.
+      * Penjual scan Kode QR milik pembeli menggunakan aplikasi.
+
+
+	      * Sistem memvalidasi kesesuaian kode dengan data pesanan yang aktif.
+      * Sistem memperbarui status pesanan menjadi 'Selesai' dan memberikan notifikasi sukses kepada kedua belah pihak.
+	Kondisi Khusus 
+	-
+	
+
+      2. Diagram Aktivitas: Pengambilan Barang (Self-Pickup)
+  
+
+Gambar 3.2.6.2 Diagram Aktifitas 5
+      7. Fungsi 6: Pengambilan Barang (Penjual yang Mengantarkan barang)
+      1. Skenario: Pembeli dapat mengambil barang langsung di penjual atau meminta agar barang dikirim ke pembeli
+
+
+Nama Use Case
+	Pengambilan Barang (Penjual yang mengantarkan barang)
+	Nomor
+	SKPL-F04
+	Pemicu Kejadian
+	-
+	Deskripsi 
+	Proses pengiriman barang melalui diantar oleh penjual
+	Aktor 
+	Pembeli, Penjual
+	Use Case Terkait 
+	-
+	Kondisi Awal 
+	Pesanan sudah dibayar, status pesanan 'Siap Diambil, dan memilih opsi “Dikirim”'.
+	Kondisi Akhir 
+	Status pesanan berubah menjadi 'Selesai' dan barang diterima oleh         pembeli
+	Alur Normal 
+	Aktor
+	Sistem
+	      * Penjual mendatangi ke lokasi pembeli, dan pembeli menunjukkan Kode QR pesanan di aplikasi
+      * Penjual scan Kode QR milik pembeli menggunakan aplikasi
+	      * Sistem memvalidasi kesesuaian kode dengan data pesanan yang aktif
+      * Sistem memperbarui status pesanan menjadi 'Selesai' dan memberikan notifikasi sukses kepada kedua belah pihak
+	Kondisi Khusus 
+	-
+	
+
+      2. Diagram Aktivitas: Pengambilan Barang
+  
+
+Gambar 3.2.7.2 Diagram Aktifitas6
+      8. Fungsi 7: Membuat Produk
+      1. Skenario: Penjual membuat daftar produk baru yang ingin dijual
+
+
+Nama Use Case
+	Membuat Produk
+	Nomor
+	SKPL-F01
+	Pemicu Kejadian
+	-
+	Deskripsi 
+	Penjual menambahkan produk baru ke dalam daftar jualan di sistem 
+	Aktor 
+	Penjual
+	Use Case Terkait 
+	-
+	Kondisi Awal 
+	Penjual sudah login ke dalam sistem
+	Kondisi Akhir 
+	Produk baru terdaftar di sistem dan dapat dilihat oleh Pembeli
+	Alur Normal 
+	Aktor
+	Sistem
+	      * Penjual membuka menu "Tambah Produk".
+      *       * Penjual memasukkan informasi produk (Nama, Deskripsi, Harga, Kategori, dan Stok).
+      *       * Penjual mengunggah foto produk.
+      *       * Penjual menekan tombol "Simpan/Publish".
+	      * Sistem memvalidasi data dan menyimpan informasi produk baru ke dalam database.
+      * Sistem menampilkan pesan sukses bahwa produk telah berhasil ditambahkan.
+	Kondisi Khusus 
+	-
+	
+
+      2. Diagram Aktivitas: Membuat Produk
+  
+
+Gambar 3.2.8.2 Diagram Aktifitas 7
+      9. Fungsi 8: Mengelola Produk
+      1. Skenario: Penjual mengelola produk yang sudah ada
+
+
+Nama Use Case
+	Mengelola Produk
+	Nomor
+	SKPL-F01
+	Pemicu Kejadian
+	-
+	Deskripsi 
+	Penjual mengelola data barang/produk
+	Aktor 
+	Penjual
+	Use Case Terkait 
+	-
+	Kondisi Awal 
+	Penjual sudah login
+	Kondisi Akhir 
+	Data produk diperbarui
+	Alur Normal 
+	Aktor
+	Sistem
+	      * Penjual membuka menu produk
+      * Penjual mengubah pesanan produk
+	      * Sistem menyimpan perubahan
+	Kondisi Khusus 
+	-
+	
+
+      2. Diagram Aktivitas: Mengelola Produk
+  
+
+Gambar 3.2.9.2 Diagram Aktifitas 8
+      10. Fungsi 9: Menerima Notifikasi
+      1. Skenario: Penjual menerima notifikasi barangnya terjual
+
+
+Nama Use Case
+	Menerima Notifikasi
+	Nomor
+	SKPL-F01
+	Pemicu Kejadian
+	-
+	Deskripsi 
+	Penjual menerima notifikasi dari sistem
+	Aktor 
+	Penjual
+	Use Case Terkait 
+	-
+	Kondisi Awal 
+	ada aktivitas terkait penjual
+	Kondisi Akhir 
+	Notifikasi ditampilkan
+	Alur Normal 
+	Aktor
+	Sistem
+	      * Penjual menerima notifikasi
+	      * Sistem mendeteksi aktivitas
+      * Sistem mengirim notifikasi
+	Kondisi Khusus 
+	-
+	
+
+      2. Diagram Aktivitas: Menerima Notifikasi
+  
+
+Gambar 3.2.10.2 Diagram Aktifitas 9
+      11. Fungsi 10: Mengirim Barang
+      1. Skenario: Penjual mengirim barang ke pembeli
+
+
+Nama Use Case
+	Mengirim Barang
+	Nomor
+	SKPL-F03
+	Pemicu Kejadian
+	-
+	Deskripsi 
+	Penjual memproses pengiriman barang melalui jasa kurir (ekspedisi)
+	Aktor 
+	Penjual
+	Use Case Terkait 
+	-
+	Kondisi Awal 
+	Pesanan sudah dibayar oleh Pembeli dan status pesanan adalah "Perlu Dikirim"
+	Kondisi Akhir 
+	Status pesanan berubah menjadi "Dikirim" dan barang dalam perjalanan
+	Alur Normal 
+	Aktor
+	Sistem
+	      * Penjual membuka detail pesanan yang perlu diproses.
+      *       * Penjual mengemas barang sesuai dengan pesanan.
+      *       * Penjual menyerahkan barang ke jasa kurir atau memanggil kurir untuk penjemputan (pickup).
+      *       * Penjual mengubah status pesanan menjadi "Dikirim" di dalam sistem.
+	      * Sistem memperbarui status pesanan dan memberikan notifikasi kepada Pembeli.
+	Kondisi Khusus 
+	-
+	
+
+      2. Diagram Aktivitas: Menerima Barang
+  
+
+Gambar 3.2.11.2 Diagram Aktifitas 10
+      12. Fungsi 11: Menerima Uang
+      1. Skenario: Barang telah dikonfirmasi pembeli lalu penjual menerima uang
+
+
+Nama Use Case
+	Menerima Uang
+	Nomor
+	SKPL-F06
+	Pemicu Kejadian
+	-
+	Deskripsi 
+	Proses penerimaan dana dari hasil penjualan setelah status pesanan        diselesaikan oleh pembeli 
+	Aktor 
+	Penjual, Admin
+	Use Case Terkait 
+	-
+	Kondisi Awal 
+	Status transaksi “Selesai” dana hasil penjualan telah diverifikasi oleh 
+sistem.
+	Kondisi Akhir 
+	Dana berpindah dari akun admin ke saldo dompet digital penjual
+
+
+	Alur Normal 
+	Aktor
+	Sistem
+	      * Penjual menerima notifikasi bahwa dana hasil penjualan telah berhasil masuk ke saldo toko.
+	      * Sistem mendeteksi status pesanan telah berubah menjadi 'Diterima'.
+      * Sistem secara otomatis melepaskan dana dari rekening Admin kepada Penjual.
+      * Sistem mengupdate saldo pada dompet digital Penjual.
+	Kondisi Khusus 
+	-
+	
+
+      2. Diagram Aktivitas: Menerima Uang
+  
+
+Gambar 3.2.12.2 Diagram Aktifitas 11
+      13. Fungsi 12: Mediasi Sengketa
+      1. Skenario: Admin memediasi antara penjual dan pembeli
+
+
+Nama Use Case
+	Mediasi Sengketa
+	Nomor
+	SKPL-F05
+	Pemicu Kejadian
+	-
+	Deskripsi 
+	Admin memediasi sengketa antara pembeli dan penjual
+	Aktor 
+	Admin
+	Use Case Terkait 
+	-
+	Kondisi Awal 
+	Sengketa sudah diajukan
+	Kondisi Akhir 
+	Sengketa diselesaikan
+	Alur Normal 
+	Aktor
+	Sistem
+	      * Admin menerima laporan sengketa
+      * Admin meninjau bukti dari kedua pihak
+      * Admin menentukan keputusan
+	      * Sistem memperbarui status sengketa
+	Kondisi Khusus 
+	-
+	
+
+      2. Diagram Aktivitas: Mediasi Sengketa
+  
+
+Gambar 3.2.13.2 Diagram Aktifitas 12
+      14. Fungsi 13: Monitoring Transaksi
+      1. Skenario: Admin memonitoring segala transaksi
+
+
+Nama Use Case
+	Monitoring Transaksi
+	Nomor
+	SKPL-F06
+	Pemicu Kejadian
+	-
+	Deskripsi 
+	Admin memantau semua transaksi dalam sistem
+	Aktor 
+	Admin
+	Use Case Terkait 
+	-
+	Kondisi Awal 
+	Admin sudah login
+	Kondisi Akhir 
+	Data Transaksi ditampilkan
+	Alur Normal 
+	Aktor
+	Sistem
+	      * Admin membuka dashboard
+	      * Sistem menampilkan data transaksi
+	Kondisi Khusus 
+	-
+	
+
+      2. Diagram Aktivitas: Monitoring Transaksi
+  
+
+Gambar 3.2.14.2 Diagram Aktifitas 13
+      15. Fungsi 14: Menghasilkan Laporan
+      1. Skenario: Admin menghasilkan segala laporan transaksi
+
+
+Nama Use Case
+	Menghasilkan Laporan
+	Nomor
+	SKPL-F06
+	Pemicu Kejadian
+	-
+	Deskripsi 
+	Admin menghasilkan laporan transaski
+	Aktor 
+	Admin
+	Use Case Terkait 
+	-
+	Kondisi Awal 
+	Data transaski tersedia
+	Kondisi Akhir 
+	Laporan berhasil dibuat
+	Alur Normal 
+	Aktor
+	Sistem
+	      * Admin memilih periode laporan
+	      * Sistem mengolah data
+      * Sistem menghasilkan laporan
+	Kondisi Khusus 
+	-
+	
+
+      2. Diagram Aktivitas: Menghasilkan Laporan
+          
+Gambar 3.2.15.2 Diagram Aktifitas 14
+      16. Fungsi 15: Mengajukan Sengketa
+      1.  Skenario: Skenario: Pengajuan Sengketa Barang Rusak saat Diterima
+
+
+Nama Use Case
+	Mengajukan Sengketa
+	Nomor
+	SKPL-F05
+	Pemicu Kejadian
+	-
+	Deskripsi 
+	Penjual merespons pengajuan sengketa dari pembeli.
+	Aktor 
+	Penjual
+	Use Case Terkait 
+	-
+	Kondisi Awal 
+	Ada sengketa aktif yang diajukan oleh Pembeli
+	Kondisi Akhir 
+	Sengketa selesai atau berlanjut ke tahap mediasi admin
+	Alur Normal 
+	Aktor
+	Sistem
+	      * Penjual menerima notifikasi sengketa dan membuka detail sengketa.
+      * Penjual meninjau alasan dan bukti dari Pembeli.
+      * Penjual memilih aksi: "Terima Sengketa" atau "Ajukan Banding".
+	      * Sistem menyimpan tanggapan Penjual dan memperbarui status sengketa.
+	Kondisi Khusus 
+	-
+	
+
+      2. Diagram Aktivitas: Mengajukan Sengketa
+  
+
+Gambar 3.2.16.2 Diagram Aktifitas 15
+      4. Deskripsi Kelas-kelas
+
+
+      17. Diagram Kelas
+          
+        Gambar 3.3.1 Diagram Kelas
+      18. Deskripsi Kelas Domain Persoalan
+
+
+Tabel 3 Deskripsi Kelas Domain Persoalan
+No.
+	Nama
+	Metode
+	Atribut
+	Tugas
+	1
+	User
+	verifikasiUser() 
+	id_user, username, role, alamat 
+	Merepresentasikan aktor yang berinteraksi di sistem (Pembeli, Penjual, Admin). 
+	2
+	Produk
+	tambahProduk(), editProduk() 
+	id_produk, nama_produk, harga, stok 
+	Merepresentasikan barang dagangan mahasiswa di lingkungan kampus. 
+	3
+	Pesanan
+	beliProduk() 
+	id_pesanan, total_harga, status 
+	Merepresentasikan kesepakatan jual-beli antara dua pihak. 
+	4
+	Pembayaran
+	bayar() 
+	id_pembayaran, metode, status 
+	Merepresentasikan bukti pemindahan dana antar pengguna. 
+	5
+	Sengketa
+	komplain(), mediasi() 
+	id_sengketa, alasan, status 
+	Merepresentasikan permasalahan yang muncul dalam transaksi. 
+	      19. Deskripsi Kelas Pengendali
+
+
+Tabel 4 Deskripsi Kelas Pengendali
+No.
+	Nama
+	Metode
+	Atribut
+	Tugas
+	1
+	Pembayaran 
+	bayar() 
+	id_pembayaran, id_pesanan, jumlah, metode_pembayaran, status_pembayaran 
+	Mengendalikan logika validasi dan eksekusi pembayaran. 
+	2
+	Pengiriman 
+	kirim(), terima() 
+	id_pengiriman, id_pesanan, status_pengiriman 
+	Mengendalikan alur logistik dan konfirmasi penerimaan barang. 
+	
+
+
+
+      20. Deskripsi Kelas Entity (Persisten)
+Tabel 5 Deskripsi Kelas Entity
+No.
+	Nama
+	Atribut
+	Metode
+	Tugas
+	1
+	User
+	id_user, username, password, role 
+	      * verifikasiUser() 
+	Menyimpan dan memvalidasi kredensial user di database. 
+	2
+	Product
+	id_produk, nama_produk, harga, stok 
+	      * tambahProduk(), editProduk(), hapusProduk() 
+	Menyimpan detail fisik dan jumlah stok produk ke database. 
+	3
+	Laporan 
+	id_laporan, jenis_laporan, isi_laporan  
+	       generasiLaporan()  
+	Mengelola penyimpanan dan pembuatan rekapitulasi data secara persisten. 
+	
+
+      21. Deskripsi Kelas Boundary
+Tabel 6 Deskripsi Kelas Boundary
+No.
+	Nama
+	Atribut
+	Metode
+	Tugas
+	1
+	Form Autentikasi 
+	inputUsername, inputPassword 
+	      * verifikasiUser() 
+	Antarmuka pengguna untuk melakukan validasi akses. 
+	2
+	Form Katalog 
+	listProduk, deskripsiProduk 
+	      * tambahProduk(), beliProduk() 
+	Antarmuka untuk mengelola dan memilih produk. 
+	3
+	Form Transaksi 
+	dataPembayaran, dataPengiriman
+	        bayar(), kirim(), terima() 
+	Antarmuka untuk memproses pembayaran dan logistik. 
+	4
+	Form Sengketa 
+	inputAlasan, statusKasus
+	        komplain(), mediasi() 
+	Antarmuka untuk mengajukan dan menyelesaikan masalah. 
+	      5. Deskripsi Perilaku Sistem
+      1. Diagram Proses
+  
+
+Gambar 3.4.1 Diagram Proses
+      2. Diagram Data
+  
+
+Gambar 3.4.2 Diagram Data
+      6. Kebutuhan Non Fungsional
+
+
+Tabel 7 Deskripsi Kebutuhan Non Fungsional
+SKPL-Id
+	Parameter
+	Kebutuhan
+	SKPL-N01
+	Availability
+	Aplikasi beroperasi 24/7 secara web-based agar bisa diakses kapan saja oleh mahasiswa.
+	SKPL-N02
+	Reliability
+	Memiliki keandalan tinggi dengan toleransi kegagalan maksimal 10%. 
+	SKPL-N03
+	Ergonomy
+	Antarmuka pengguna (GUI) harus konsisten, indah, dan mudah dioperasikan tanpa membingungkan.
+	SKPL-N04
+	Portability
+	Sistem dapat diakses melalui berbagai browser modern (Chrome, Edge, Firefox) baik di perangkat desktop maupun mobile. 
+	SKPL-N05
+	Response time
+	Sistem harus memberikan respon cepat dalam pemrosesan data transaksi dan pemuatan halaman katalog.
+	SKPL-N06
+	Security
+	Keamanan transaksi dijamin melalui sistem escrow dan integrasi payment gateway yang aman.
+	      7. Batasan Perancangan
+      * Aplikasi berbasis web yang diakses melalui browser.
+      * Dibangun menggunakan HTML, CSS, Javascript, dan SQL Server.
+      * Hanya mendukung transaksi dalam mata uang Rupiah.
+      * Tidak menggunakan jasa ekspedisi eksternal secara otomatis; pengiriman dikelola langsung oleh penjual atau diambil sendiri oleh pembeli.
+      * Berjalan pada server berbasis Linux atau Windows.
+      1. Ringkasan Kebutuhan 
+      1. Ringkasan Kebutuhan Fungsional
+
+
+Tabel 8 Ringkasan Kebutuhan Fungsional
+SKPL-Id
+	Keterangan
+	SKPL-F01
+	Modul manajemen produk (tambah, edit, hapus).
+	SKPL-F02
+	Pemesanan dan pembayaran online dengan integrasi Payment Gateway.
+	SKPL-F03
+	Pelacakan pengiriman barang yang dikelola langsung oleh penjual.
+	SKPL-F04
+	Konfirmasi penerimaan barang oleh pembeli, baik untuk barang yang dikirim maupun diambil langsung.
+	SKPL-F05
+	Mekanisme sengketa dan mediasi oleh admin.
+	SKPL-F06
+	Dashboard monitoring dan laporan transaksi periodik.
+	
+
+      2. Ringkasan Kebutuhan Non Fungsional
+
+
+Tabel 9 Ringkasan Kebutuhan Non Fungsional
+SKPL-Id
+	Keterangan
+	SKPL-N01
+	Ketersediaan sistem secara terus-menerus (24/7). 
+	SKPL-N02
+	Keandalan sistem dengan tingkat kegagalan rendah. 
+	SKPL-N03
+	Kemudahan penggunaan dan antarmuka yang nyaman. 
+	SKPL-N04
+	Kemampuan berjalan di berbagai perangkat dan browser. 
+	SKPL-N05
+	Kecepatan respon sistem terhadap aksi pengguna. 
+	SKPL-N06
+	Keamanan data dan transaksi finansial. 
+	SKPL-N07
+	Penggunaan Bahasa Indonesia yang standar. 
+	SKPL-N08
+	Transparansi dan akuntabilitas sistem transaksi. 
+	
+
+
+
+
+
+Jurusan Teknik Informatika  ITS
+	SKPL-XXX
+	Halaman  dari  
+	Template dokumen ini dan informasi yang dimilikinya adalah milik Laboratorium Rekayasa Perangkat Lunak Jurusan Teknik  Informatika-ITS dan bersifat rahasia. Dilarang me-reproduksi dokumen ini tanpa diketahui oleh Laboratorium Rekayasa Perangkat Lunak Jurusan Teknik Informatika-ITS.
