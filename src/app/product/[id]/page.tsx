@@ -4,6 +4,7 @@ import { useState, use } from "react";
 import { Button } from "@/components/ui/button";
 import { Store, MessageCircle, Star, MapPin, ChevronRight, Package, Tag, Shield, Truck, Clock, Heart, Share2, Minus, Plus } from "lucide-react";
 import { useStore } from "@/store/useStore";
+import Link from "next/link";
 
 export default function ProductDetail({ params }: { params: Promise<{ id: string }> }) {
   const { id } = use(params);
@@ -224,10 +225,13 @@ export default function ProductDetail({ params }: { params: Promise<{ id: string
             <div className="flex gap-4 mt-auto">
               <Button
                 variant="outline"
-                className="h-14 px-6 text-sm border-2 border-border bg-black text-primary hover:bg-primary hover:text-black transition-all duration-300 cursor-pointer uppercase tracking-wider neobrutalism-shadow-sm hover:shadow-none hover:translate-x-[4px] hover:translate-y-[4px]"
+                className="h-14 px-6 text-sm border-[3px] border-border bg-background text-foreground hover:bg-foreground hover:text-background transition-all duration-300 cursor-pointer uppercase tracking-wider neobrutalism-shadow-sm hover:shadow-none hover:translate-x-[4px] hover:translate-y-[4px]"
+                asChild
               >
-                <MessageCircle size={18} className="mr-2" strokeWidth={2.5} />
-                Chat <span className="ml-1 text-[10px] font-normal">(チャット)</span>
+                <Link href="/chat">
+                  <MessageCircle size={18} className="mr-2" strokeWidth={2.5} />
+                  Chat <span className="ml-1 text-[10px] font-normal opacity-50">(チャット)</span>
+                </Link>
               </Button>
               <Button className="h-14 px-12 text-sm border-2 border-border bg-primary text-black uppercase tracking-widest font-black hover:bg-primary/90 transition-all duration-300 cursor-pointer flex-grow max-w-sm neobrutalism-shadow-sm hover:shadow-none hover:translate-x-[4px] hover:translate-y-[4px]" asChild>
                 <a href={`/checkout/${id}`}>Beli Sekarang <span className="ml-2 text-xs">(今すぐ購入)</span></a>
